@@ -46,6 +46,10 @@ describe('dependency security pins', () => {
     assert.ok(compareVersions(lockedVersion('@modelcontextprotocol/sdk'), '1.30.1') >= 0);
   });
 
+  it('keeps cross-spawn at or above the fixed release', () => {
+    assert.ok(compareVersions(lockedVersion('cross-spawn'), '7.1.0') >= 0);
+  });
+
   it('keeps body-parser at or above the fixed release', () => {
     assert.ok(compareVersions(lockedVersion('body-parser'), '2.4.0') >= 0);
   });
